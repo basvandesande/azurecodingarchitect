@@ -33,7 +33,7 @@
             {{ end }}
         </div>
 
-        {{ if and (gt .Site.Languages 1) (.Site.Params.showHeaderLanguageChooser | default true) }}
+        {{ if and false (.Site.Params.showHeaderLanguageChooser | default true) }}
             {{- $language := .Language -}}
             <div class="languages">
             {{ range $.Site.Home.AllTranslations }}

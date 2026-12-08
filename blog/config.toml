@@ -29,6 +29,7 @@ disqusShortname = ""
 
   # Description and meta data for the search engines
   author = "Bas van de Sande"
+  email = "bas@vd-sande.nl"
   description = "Tinkering with Azure and other technologies"
   keywords = "blog,azure,cosmosdb,aks,kubernetes,k3s,docker,c#,visualstudio,architecture,technology,xpirit"
 
@@ -194,7 +195,7 @@ disqusShortname = ""
   [markup.goldmark]
     [markup.goldmark.renderer]
       # Change to 'true' if you need to render raw HTML within your markdown content
-      unsafe = false
+      unsafe = true
 
   [markup.tableOfContents]
     endLevel = 5

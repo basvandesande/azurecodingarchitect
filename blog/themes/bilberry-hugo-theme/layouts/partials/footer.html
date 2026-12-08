@@ -41,7 +41,7 @@
             </div>
             {{ end }}
 
-            {{ if and (.Site.Params.showFooterLanguageChooser | default true)  (gt .Site.Languages 1) }}
+            {{ if and false (.Site.Params.showFooterLanguageChooser | default true) }}
             {{- $.Scratch.Set "language" .Language -}}
             <div class="languages">
                 <strong>{{ i18n "otherLanguages" }}</strong>
